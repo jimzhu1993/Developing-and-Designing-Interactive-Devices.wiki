@@ -5,7 +5,7 @@
 
 **a. What line(s) of code do you need to change to make the LED blink (like, at all)?**
 
-We need to add `int led_Pin = 9;` in setup function and replace all `LED_BULTIN` with `led_Pin`.
+We need to add `int led_Pin = 9` in setup function and replace all `LED_BULTIN` with `led_Pin`.
 
 **b. What line(s) of code do you need to change to change the rate of blinking?**
 
@@ -19,7 +19,7 @@ A resistor.
 
 **a. Which lines do you need to modify to correspond with your button and LED pins?**
 
-Change the number of the LED pin to `int ledPin = 9;`
+Change the number of the LED pin to `int ledPin = 9`
 
 **b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.**
 
@@ -59,7 +59,7 @@ There isn't any modification needed.
 
 **b) How would you change the rate of fading?**
 
-Modify the parameter in delay function. e.g. If I want to increase the speed, I change it to `delay(20);`
+Modify the parameter in delay function. e.g. If I want to increase the speed, I change it to `delay(20)`
 
 **c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?**
 
@@ -101,4 +101,4 @@ It is no linear. According to the data sheet of the FSR, it is more likely to be
 
 **c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?**
 
-We can linearly map analog value from 0 to 1023 to LED's range, which is 0 to 255, by change `analogWrite(ledPin, fadeValue);` to `analogWrite(ledPin, sensorValue/4);` and use the `sensorValue` in Potentiometer code  
+We can linearly map analog value from 0 to 1023 to LED's range, which is 0 to 255, by change `analogWrite(ledPin, fadeValue)` to `analogWrite(ledPin, sensorValue/4)` and use the `sensorValue` in Potentiometer code.
