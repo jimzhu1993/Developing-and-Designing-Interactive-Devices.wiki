@@ -2,6 +2,7 @@
 ## 1. Blinking LEDs with Arduino
 ### Part A. Revisiting Blink
 1. Blinking LEDs with Arduino
+
 a. What line(s) of code do you need to change to make the LED blink (like, at all)?
 
 b. What line(s) of code do you need to change to change the rate of blinking?
