@@ -130,17 +130,13 @@ LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
 
 //Fading with Potentiometer
 int sensorPin = A0;    // select the input pin for the potentiometer
-int ledPin = 9;      // select the pin for the LED
-int sensorValue = 0;  // variable to store the value coming from the sensor
 
 void setup() {
-  // declare the ledPin as an OUTPUT:
-  pinMode(ledPin, OUTPUT);
   // set up the LCD's number of columns and rows:
   lcd.begin(16, 2);
 }
 
 void loop() {
-  lcd.print(analogRead(A0));
+  lcd.print(analogRead(sensorPin));
 }
 ```
