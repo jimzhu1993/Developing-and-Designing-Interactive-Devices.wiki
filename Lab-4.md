@@ -1,1 +1,3 @@
-Placeholder
+# Make a Digital Timer!
+## 1. Blinking LEDs with Arduino
+### Part A. Revisiting Blink
