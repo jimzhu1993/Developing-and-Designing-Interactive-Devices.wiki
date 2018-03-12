@@ -1,6 +1,6 @@
 # Make a Digital Timer!
 ## 1. Blinking LEDs with Arduino
-### Part A. Revisiting Blink
+## Part A. Revisiting Blink
 ### 1. Blinking LEDs with Arduino
 
 **a. What line(s) of code do you need to change to make the LED blink (like, at all)?**
@@ -65,6 +65,6 @@ Modify the parameter in delay function. e.g. If I want to increase the speed, I 
 
 We can make a new function and undo the non-linear relation and make it linear according to the data sheet of diode.
 
-### Part A. Advanced Inputs
+## Part B. Advanced Inputs
 
 ### 1. Potentiometer
