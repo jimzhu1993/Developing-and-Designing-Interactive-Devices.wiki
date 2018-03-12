@@ -177,3 +177,9 @@ void loop() {
   delay(20);
 }
 ```
+## Part D. Timer
+
+**a. Make a short video showing how your timer works, and what happens when time is up!**
+
+**b. Post a link to the completed lab report to the class Slack.**
+-[link]()
