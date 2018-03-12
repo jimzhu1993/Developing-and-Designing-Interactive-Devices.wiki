@@ -62,3 +62,6 @@ There isn't any modification needed.
 Modify the parameter in delay function. e.g. If I want to increase the speed, I change it to `delay(20);`
 
 **c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?**
+
+We can make a new function and undo the non-linear relation and make it linear according to the data sheet of diode.
+
