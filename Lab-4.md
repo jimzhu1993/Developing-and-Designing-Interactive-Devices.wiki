@@ -116,3 +116,38 @@ We can linearly map analog value from 0 to 1023 to LED's range, which is 0 to 25
 **c. What line of code do you need to change to make it flash your name instead of "Hello World"?**
 
 Change `lcd.print("hello, world!")` to `lcd.print("Yuxiang")`
+
+**d. Include a copy of your Lowly Multimeter code in your lab write-up.**
+
+```
+// include the library code:
+#include <LiquidCrystal.h>
+
+// initialize the library by associating any needed LCD interface pin
+// with the arduino pin number it is connected to
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+//Fading with Potentiometer
+int sensorPin = A0;    // select the input pin for the potentiometer
+int ledPin = 9;      // select the pin for the LED
+int sensorValue = 0;  // variable to store the value coming from the sensor
+
+void setup() {
+  // declare the ledPin as an OUTPUT:
+  pinMode(ledPin, OUTPUT);
+  // set up the LCD's number of columns and rows:
+  lcd.begin(16, 2);
+  // Print a message to the LCD.
+  lcd.print("Analog value is:");
+}
+
+void loop() {
+  // read the value from the sensor:
+  sensorValue = analogRead(sensorPin);
+  // turn the ledPin on
+  analogWrite(ledPin, sensorValue / 4);
+  lcd.setCursor(0, 1);
+  lcd.print(analogRead(A0));
+}
+```
