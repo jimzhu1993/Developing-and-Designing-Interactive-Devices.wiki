@@ -51,3 +51,12 @@ void loop() {
   }
 }
 ```
+### 3. Fading LEDs on and off using Arduino
+
+**a) Which line(s) of code do you need to modify to correspond with your LED pin?**
+
+int ledPin = 9;
+
+**b) How would you change the rate of fading?**
+
+**c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?**
