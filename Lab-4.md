@@ -143,6 +143,7 @@ void loop() {
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up.**
 
+Pair-up with Pengfu Yuzhen
 ```
 #include <LiquidCrystal.h>
 
