@@ -1,5 +1,5 @@
 Welcome to the Developing-and-Designing-Interactive-Devices wiki!
 - Yuxiang Zhu (yz2329) 
 - Course Project For CS 5424
-### lab 4
-- [https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-4)]
+### Lab
+- [lab 4](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-4))
