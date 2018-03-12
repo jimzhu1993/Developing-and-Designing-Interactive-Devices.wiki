@@ -65,3 +65,6 @@ Modify the parameter in delay function. e.g. If I want to increase the speed, I 
 
 We can make a new function and undo the non-linear relation and make it linear according to the data sheet of diode.
 
+### Part A. Advanced Inputs
+
+### 1. Potentiometer
