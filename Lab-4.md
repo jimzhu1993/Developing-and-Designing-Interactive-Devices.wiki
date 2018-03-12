@@ -1,7 +1,7 @@
 # Make a Digital Timer!
 ## 1. Blinking LEDs with Arduino
 ### Part A. Revisiting Blink
-1. Blinking LEDs with Arduino
+### 1. Blinking LEDs with Arduino
 
 a. What line(s) of code do you need to change to make the LED blink (like, at all)?
 
