@@ -5,7 +5,7 @@
 
 **a. What line(s) of code do you need to change to make the LED blink (like, at all)?**
 
-We need to add `int led_Pin = 9;`
+We need to add `int led_Pin = 9;` in setup function and replace `LED_BULTIN` with `led_Pin`.
 
 **b. What line(s) of code do you need to change to change the rate of blinking?**
 
