@@ -99,6 +99,6 @@ void loop() {
 
 It is no linear. According to the data sheet of the FSR, it is more likely to be logarithmic.
 
-`c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?`
+**c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?**
 
-We can create a function to linearly map analog value from 0 to 1023 to LED's range, which is 0 to 255.
+We can linearly map analog value from 0 to 1023 to LED's range, which is 0 to 255, that is, change `analogWrite(ledPin, sensorValue);` to `analogWrite(ledPin, sensorValue/4);`
