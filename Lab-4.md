@@ -9,4 +9,6 @@ We need to add `int led_Pin = 9;` in setup function and replace all `LED_BULTIN`
 
 **b. What line(s) of code do you need to change to change the rate of blinking?**
 
+We need to change `time` in delay function.
+
 **c. What circuit element would you want to add to protect the board and external LED?**
