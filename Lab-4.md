@@ -91,8 +91,8 @@ void loop() {
 
 **a. What resistance values do you see from your force sensor?**
 
-When the Vin = 5V and you apply a large amount of force to get the highest sensor value of 1023, you get a Vout = (sensorValue * 5.0 / 1023) = 5.0V, which will give a minimum resistance value of 0. 
-When you apply no force, which is a sensor value of 0, Vout = 0, you will get infinite resistance (means open circuit -> no current will flow -> no light)
+* When the Vin = 5V and you apply a large amount of force to get the highest sensor value of 1023, you get a Vout = (sensorValue * 5.0 / 1023) = 5.0V, which will give a minimum resistance value of 0. 
+* When you apply no force, which is a sensor value of 0, Vout = 0, you will get infinite resistance (means open circuit -> no current will flow -> no light)
 
 **b. What kind of relationship does the resistance have as a function of the force applied? (e.g., linear?)**
 
