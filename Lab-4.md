@@ -12,3 +12,7 @@ We need to add `int led_Pin = 9;` in setup function and replace all `LED_BULTIN`
 We need to change `time` in delay function.
 
 **c. What circuit element would you want to add to protect the board and external LED?**
+
+A resistor.
+
+### 2. Digitally toggle LEDs on and off using the Arduino
