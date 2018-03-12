@@ -68,3 +68,23 @@ We can make a new function and undo the non-linear relation and make it linear a
 ## Part B. Advanced Inputs
 
 ### 1. Potentiometer
+
+```
+int sensorPin = A0;    // select the input pin for the potentiometer
+int ledPin = 9;      // select the pin for the LED
+int sensorValue = 0;  // variable to store the value coming from the sensor
+
+void setup() {
+  // declare the ledPin as an OUTPUT:
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  // read the value from the sensor:
+  sensorValue = analogRead(sensorPin);
+  // turn the ledPin on
+  analogWrite(ledPin, sensorValue / 4);
+}
+```
+
+### 2. Force Sensitive Sensor
