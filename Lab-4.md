@@ -91,9 +91,14 @@ void loop() {
 
 **a. What resistance values do you see from your force sensor?**
 
-* When the Vin = 5V and you apply a large amount of force to get the highest sensor value of 1023, you get a Vout = (sensorValue * 5.0 / 1023) = 5.0V, which will give a minimum resistance value of 0. 
-* When you apply no force, which is a sensor value of 0, Vout = 0, you will get infinite resistance (means open circuit -> no current will flow -> no light)
+* When you apply no force, the analog value is 0, which means it has infinite resistance.
+
+* When you apply the largest force you can possible do, the analog value is 1023, which will give a minimum resistance value of 0. 
 
 **b. What kind of relationship does the resistance have as a function of the force applied? (e.g., linear?)**
 
+It is no linear. According to the data sheet of the FSR, it is more likely to be logarithmic.
+
 `c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?`
+
+We can create a function to linearly map analog value from 0 to 1023 to LED's range, which is 0 to 255.
