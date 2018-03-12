@@ -55,8 +55,10 @@ void loop() {
 
 **a) Which line(s) of code do you need to modify to correspond with your LED pin?**
 
-int ledPin = 9;
+There isn't any modification needed.
 
 **b) How would you change the rate of fading?**
+
+Modify the parameter in delay function. e.g. If I want to increase the speed, I change it to `delay(20);`
 
 **c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?**
