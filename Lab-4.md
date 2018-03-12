@@ -182,4 +182,4 @@ void loop() {
 **a. Make a short video showing how your timer works, and what happens when time is up!**
 
 **b. Post a link to the completed lab report to the class Slack.**
--[link]()
+-[link](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-4)
