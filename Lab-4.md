@@ -143,7 +143,7 @@ void loop() {
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up.**
 
-Pair-up with Peng fuyuzhen(fp73)
+Pair-up with Peng Fuyuzhen(fp73)
 ```
 #include <LiquidCrystal.h>
 
