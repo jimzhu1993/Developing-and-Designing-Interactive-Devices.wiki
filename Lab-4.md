@@ -138,16 +138,9 @@ void setup() {
   pinMode(ledPin, OUTPUT);
   // set up the LCD's number of columns and rows:
   lcd.begin(16, 2);
-  // Print a message to the LCD.
-  lcd.print("Analog value is:");
 }
 
 void loop() {
-  // read the value from the sensor:
-  sensorValue = analogRead(sensorPin);
-  // turn the ledPin on
-  analogWrite(ledPin, sensorValue / 4);
-  lcd.setCursor(0, 1);
   lcd.print(analogRead(A0));
 }
 ```
