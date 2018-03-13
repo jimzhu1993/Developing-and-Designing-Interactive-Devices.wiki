@@ -225,7 +225,7 @@ void loop() {
     }
 }
 ```
-[Video](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-4)
+[Video](https://drive.google.com/file/d/14x_RC0bzBYCM-Yc2Fx-lWnsg_D5p4beX/view?usp=sharing)
 
 **b. Post a link to the completed lab report to the class Slack.**
 
