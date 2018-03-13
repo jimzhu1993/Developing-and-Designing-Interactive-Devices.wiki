@@ -184,7 +184,8 @@ void loop() {
 ## Part D. Timer
 
 **a. Make a short video showing how your timer works, and what happens when time is up!**
-Code
+
+**Code**
 ```
 // include the library code:
 #include <LiquidCrystal.h>
