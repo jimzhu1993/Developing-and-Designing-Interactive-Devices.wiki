@@ -184,7 +184,46 @@ void loop() {
 ## Part D. Timer
 
 **a. Make a short video showing how your timer works, and what happens when time is up!**
+Code
+```
+// include the library code:
+#include <LiquidCrystal.h>
 
+// initialize the library by associating any needed LCD interface pin
+// with the arduino pin number it is connected to
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+int count= 0;
+
+void setup() {
+  // set up the LCD's number of columns and rows:
+  lcd.begin(16, 2);
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  if (analogRead(A0)!=0){
+    count += 1;
+  }else{
+    if (count != 0){
+      count -= 1;
+      }
+    }
+  // set the cursor to column 0, line 1
+  // (note: line 1 is the second row, since counting begins with 0):
+  lcd.setCursor(0, 0);
+  // print the number of seconds since reset:
+  lcd.print("Counting down:");
+  lcd.setCursor(0, 1);
+  lcd.print(count);
+  delay(1000);
+  if (count == 0){
+    digitalWrite(LED_BUILTIN, HIGH);
+  }else{
+    digitalWrite(LED_BUILTIN, LOW);
+    }
+}
+```
 [Video](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-4)
 
 **b. Post a link to the completed lab report to the class Slack.**
