@@ -105,13 +105,17 @@ We can linearly map analog value from 0 to 1023 to LED's range, which is 0 to 25
 
 ## Part C. Writing to the LCD
 
-**a. What voltage level do you need to power your display? b. What voltage level do you need to power the display backlight?**
+**a_1. What voltage level do you need to power your display? **
 
 5V
 
-**b. What was one mistake you made when wiring up the display? How did you fix it?**
+**a_2. What voltage level do you need to power the display backlight?**
 
 3.3V
+
+**b. What was one mistake you made when wiring up the display? How did you fix it?**
+
+I have reversed pin 2,3,4,5 when wiring up the display. Simple fix is to reverse the order to make it right.
 
 **c. What line of code do you need to change to make it flash your name instead of "Hello World"?**
 
