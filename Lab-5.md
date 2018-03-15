@@ -15,6 +15,8 @@
 
 **a. Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?**
 
+The voltage increase rapidly when the object is within 5 cm to the sensor, but once reach 5 cm, the voltage starts to decrease exponentially. 
+
 ### 2. Accelerometer
 
 **a. Include your accelerometer read-out code in your write-up.**
