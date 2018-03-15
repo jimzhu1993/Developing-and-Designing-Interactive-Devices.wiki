@@ -59,3 +59,6 @@ void loop() {
 
 ### 1. Rotary Encoder
 
+![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/Rotary%20Encoder.jpeg)
+
+## Part D. Logging values to the EEPROM and reading them back
