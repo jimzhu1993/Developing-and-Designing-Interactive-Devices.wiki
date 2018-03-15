@@ -46,14 +46,11 @@ void loop() {
 
   lcd.setCursor(0, 0);
   lcd.print("x:");
-  lcd.setCursor(2, 0);
   lcd.print(x);
-  lcd.setCursor(8, 0);
   lcd.print(" y:");
-  lcd.setCursor(10, 0);
   lcd.print(y);
   lcd.setCursor(0, 1);
-  lcd.print(" z:");
+  lcd.print("z:");
   lcd.print(z);
 }
 ```
