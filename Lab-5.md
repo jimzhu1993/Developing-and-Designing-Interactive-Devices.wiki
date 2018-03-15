@@ -15,12 +15,50 @@
 
 **a. Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?**
 
-The voltage increase rapidly when the object is within 5 cm to the sensor, but once reach 5 cm, the voltage starts to decrease exponentially. ![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/lab%205%20diagram.jpg)
+The voltage increase rapidly when the object is within 5 cm to the sensor, but once reach 5 cm, the voltage starts to decrease exponentially. 
+![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/lab%205%20diagram.jpg)
+The result matchs the datasheet, but the value is a little bit off.
 
 ### 2. Accelerometer
 
 **a. Include your accelerometer read-out code in your write-up.**
 
+```
+#include <LiquidCrystal.h>
+
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+// these constants describe the pins. They won't change:
+const int xpin = A3;                  // x-axis of the accelerometer
+const int ypin = A2;                  // y-axis
+const int zpin = A1;                  // z-axis (only on 3-axis models)
+
+void setup() {
+  Serial.begin(9600);
+  lcd.begin(16, 2);
+}
+
+void loop() {
+  int x = analogRead(xpin);
+  int y = analogRead(ypin);
+  int z = analogRead(zpin);
+
+  lcd.setCursor(0, 0);
+  lcd.print("x:");
+  lcd.setCursor(2, 0);
+  lcd.print(x);
+  lcd.setCursor(8, 0);
+  lcd.print(" y:");
+  lcd.setCursor(10, 0);
+  lcd.print(y);
+  lcd.setCursor(0, 1);
+  lcd.print(" z:");
+  lcd.print(z);
+}
+```
+
 ## Part C. Count/Time-Based Sensors
 
 ### 1. Rotary Encoder
+
