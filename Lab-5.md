@@ -12,3 +12,7 @@
 ## Part B. Voltage Varying Sensors
 
 ### 1. IR Distance Sensor
+
+**a. Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?**
+
+### 2. Accelerometer
