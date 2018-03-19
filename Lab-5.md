@@ -30,9 +30,9 @@ const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
 LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
 
 // these constants describe the pins. They won't change:
-const int xpin = A3;                  // x-axis of the accelerometer
+const int xpin = A1;                  // x-axis of the accelerometer
 const int ypin = A2;                  // y-axis
-const int zpin = A1;                  // z-axis (only on 3-axis models)
+const int zpin = A3;                  // z-axis (only on 3-axis models)
 
 void setup() {
   Serial.begin(9600);
@@ -40,18 +40,30 @@ void setup() {
 }
 
 void loop() {
-  int x = analogRead(xpin);
-  int y = analogRead(ypin);
-  int z = analogRead(zpin);
-
+  printToSerialMonitor();
   lcd.setCursor(0, 0);
   lcd.print("x:");
-  lcd.print(x);
+  lcd.setCursor(2, 0);
+  lcd.print(analogRead(xpin));
+  lcd.setCursor(8, 0);
   lcd.print(" y:");
-  lcd.print(y);
+  lcd.setCursor(10, 0);
+  lcd.print(analogRead(ypin));
   lcd.setCursor(0, 1);
-  lcd.print("z:");
-  lcd.print(z);
+  lcd.print(" z:");
+  lcd.print(analogRead(zpin));
+}
+
+void printToSerialMonitor() {
+  Serial.print("x: ");
+  Serial.print(analogRead(xpin));
+  Serial.print("\t");
+  Serial.print("y: ");
+  Serial.print(analogRead(ypin));
+  Serial.print("\t");
+  Serial.print("z: ");
+  Serial.print(analogRead(zpin));
+  Serial.println();
 }
 ```
 
