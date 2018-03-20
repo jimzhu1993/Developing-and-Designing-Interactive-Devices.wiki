@@ -22,7 +22,7 @@ The result matchs the datasheet, but the value is a little bit off.
 ### 2. Accelerometer
 
 **a. Include your accelerometer read-out code in your write-up.**
-
+![](https://d2mxuefqeaa7sj.cloudfront.net/s_71F09F3ED4CBF15E4E41C930C07DF8B877C62FC00B8DAFF082C53D6B25FE84B8_1521501402136_Screen+Shot+2018-03-19+at+7.14.59+PM.png)
 ```
 #include <LiquidCrystal.h>
 
