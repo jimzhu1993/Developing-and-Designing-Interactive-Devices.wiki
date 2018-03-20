@@ -80,10 +80,96 @@ void printToSerialMonitor() {
 
 **a. Turn in a copy of your final state diagram.**
 
-![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/state_diagram.jpeg)
+![](https://d2mxuefqeaa7sj.cloudfront.net/s_71F09F3ED4CBF15E4E41C930C07DF8B877C62FC00B8DAFF082C53D6B25FE84B8_1521523028896_WechatIMG136.jpeg)
 
 ### 2. Reading and writing values to the Arduino EEPROM
 
-**a. How many byte-sized data samples can you store on the Atmega328? b. How would you get your analog data from the ADC to be byte-sized?**
+**a. How many byte-sized data samples can you store on the Atmega328?**
 
-Video
+1024.
+
+**b. How would you get your analog data from the ADC to be byte-sized?**
+
+we can divide the analog data by 4 to make it byte-sized.
+```c++
+    #include <LiquidCrystal.h>
+    #include <EEPROM.h>
+    
+    // LCD
+    const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+    LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+    
+    // Pins
+    const int doPin = A5;
+    const int rePin = A4;
+    const int miPin = A3;
+    const int faPin = A2;
+    const int soPin = A1;
+    const int laPin = A0;
+    const int tiPin = 9;
+    const int playbackPin = 6;
+    const int audioPin = 8;
+    
+    // Durations
+    const int noteDuration = 500;
+    
+    // Notes {do, re, mi fa, so, la, ti}
+    int notes[7] = {262, 294, 330, 349, 392, 440, 494};
+    
+    const int DO = 0;
+    const int RE = 1;
+    const int MI = 2;
+    const int FA = 3;
+    const int SO = 4;
+    const int LA = 5;
+    const int TI = 6;
+    
+    int addr = 0;
+    
+    void setup() {
+      lcd.begin(16, 2);
+      Serial.begin(9600);
+    }
+    
+    void loop() {
+      lcd.setCursor(0, 0);
+      lcd.print("Now playing:");
+      lcd.setCursor(0, 1);
+    
+      if (analogRead(doPin) == 0) {
+        playAndSaveNote(DO);
+      } else if (analogRead(rePin) == 0) {
+        playAndSaveNote(RE);
+      } else if (analogRead(miPin) == 0) {
+        playAndSaveNote(MI);
+      } else if (analogRead(faPin) == 0) {
+        playAndSaveNote(FA);
+      } else if (analogRead(soPin) == 0) {
+        playAndSaveNote(SO);
+      } else if (analogRead(laPin) == 0) {
+        playAndSaveNote(LA);
+      } else if (digitalRead(tiPin) == 0) {
+        playAndSaveNote(TI);
+      } else {
+        lcd.print("-");
+        noTone(audioPin);
+      }
+    
+      if (digitalRead(playbackPin) == 0) {
+        lcd.setCursor(0, 0);
+        lcd.print("Replaying...");
+        for (int i = 0; i < addr; i++) {
+          tone(audioPin, notes[EEPROM.read(i)], noteDuration * 0.5);
+          delay(noteDuration * 0.5);
+        }
+      }
+    }
+    
+    void playAndSaveNote(int note) {
+      lcd.print(note);
+      tone(audioPin, notes[note], noteDuration);
+      EEPROM.write(addr++, note);
+      delay(noteDuration);
+    }
+```
+- [Video](https://drive.google.com/file/d/13jkuhC9q3ww2qvKpOJH0a8v9csyR3AVy/view?usp=sharing)
