@@ -79,6 +79,8 @@ void printToSerialMonitor() {
 
 **a. Turn in a copy of your final state diagram.**
 
+![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/state_diagram.jpeg)
+
 ### 2. Reading and writing values to the Arduino EEPROM
 
 **a. How many byte-sized data samples can you store on the Atmega328? b. How would you get your analog data from the ADC to be byte-sized?**
