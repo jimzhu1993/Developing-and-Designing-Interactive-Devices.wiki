@@ -85,11 +85,9 @@ void printToSerialMonitor() {
 ### 2. Reading and writing values to the Arduino EEPROM
 
 **a. How many byte-sized data samples can you store on the Atmega328?**
-
 1024.
 
 **b. How would you get your analog data from the ADC to be byte-sized?**
-
 we can divide the analog data by 4 to make it byte-sized.
 ```c++
     #include <LiquidCrystal.h>
