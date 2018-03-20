@@ -72,6 +72,7 @@ void printToSerialMonitor() {
 ### 1. Rotary Encoder
 
 ![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/Rotary%20Encoder.jpeg)
+![Output](https://d2mxuefqeaa7sj.cloudfront.net/s_71F09F3ED4CBF15E4E41C930C07DF8B877C62FC00B8DAFF082C53D6B25FE84B8_1521140026323_Screen+Shot+2018-03-15+at+2.52.14+PM.png)
 
 ## Part D. Logging values to the EEPROM and reading them back
 
