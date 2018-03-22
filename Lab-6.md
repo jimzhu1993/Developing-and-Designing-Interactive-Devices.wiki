@@ -12,3 +12,9 @@
 2. What are the inputs to the drawing function?
 
 3. How can the screen be cleared?
+```c++
+socket.on('reset', function() { // on a 'reset' message clean and reste firstMessage
+      firstMessage=true;
+      ctx.clear();
+    }
+```
