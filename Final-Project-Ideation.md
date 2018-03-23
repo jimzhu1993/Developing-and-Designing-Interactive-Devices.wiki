@@ -13,9 +13,8 @@ Yuxiang Zhu (yz2329)
 ## Idea 2: An emotion recorder
 ### Goal:
 1. Record the emotion when we are about home.
-2. Make a monthly album to reflect our emotion over the month.
-3. Give advice like "smile" on a monthly basis.
+2. Make a weekly album to reflect our emotion.
+3. Give advice like "smile" on a weekly basis.
 
 ### Sketch:
 ![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/Drawing-2.png)
-
