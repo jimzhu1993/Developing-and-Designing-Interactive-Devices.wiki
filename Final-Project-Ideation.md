@@ -8,7 +8,7 @@ Yuxiang Zhu (yz2329)
 3. Send "correctly locked" message to administrator.
 
 ### Sketch:
-
+![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/Drawing-2.jpeg)
 
 ## Idea 2: A magnetic lock for bike sharing system
 ### Goal:
