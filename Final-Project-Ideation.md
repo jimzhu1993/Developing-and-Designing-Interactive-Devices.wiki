@@ -17,4 +17,5 @@ Yuxiang Zhu (yz2329)
 3. Give advice like "smile" on a monthly basis.
 
 ### Sketch:
+![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/Drawing-2.png)
 
