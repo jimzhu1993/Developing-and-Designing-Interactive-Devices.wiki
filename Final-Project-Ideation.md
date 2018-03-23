@@ -10,7 +10,7 @@ Yuxiang Zhu (yz2329)
 ### Sketch:
 ![](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/blob/master/Drawing-2.jpeg)
 
-## Idea 2: An emotion recorder
+## Idea 2: An emotion recorder (AKA smile test)
 ### Goal:
 1. Record the emotion when we are about home.
 2. Make a weekly album to reflect our emotion.
