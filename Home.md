@@ -4,3 +4,4 @@ Welcome to the Developing-and-Designing-Interactive-Devices wiki!
 ### Lab
 - [Lab 4](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-4)
 - [Lab 5](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-5)
+- [Lab 6](https://github.com/jimzhu1993/Developing-and-Designing-Interactive-Devices/wiki/Lab-6)
