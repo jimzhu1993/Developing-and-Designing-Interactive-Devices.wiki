@@ -27,8 +27,8 @@
 
 When the server receives reset signal and the following function is called to clear the canvas.
 ```c++
-socket.on('reset', function() { // on a 'reset' message clean and reste firstMessage
-      firstMessage=true;
-      ctx.clear();
-    }
+        socket.on('reset', function() { // on a 'reset' message clean and reste firstMessage
+              firstMessage=true;
+              ctx.clear();
+            }
 ```
