@@ -45,6 +45,7 @@ When the server receives reset signal and the following function is called to cl
 We are using accelerometer and a button as inputs because it works pretty much like the Thinkpad trackpoint and make the drawing easier. 
 
 **2. In what format does the server expect the X & Y values from the Arduino?**
+
 "(string) , (string)"
 
 **3. What else does the Arduino need to do? The sensorCode folder has an almost working example.**
