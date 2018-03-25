@@ -23,6 +23,11 @@
 
 2. What are the inputs to the drawing function?
 
+```c++
+    var transmitData = [data.split(',')[0],data.split(',')[1]];
+    io.emit('new-pos', transmitData);
+```
+
 3. How can the screen be cleared?
 
 When the server receives reset signal and the following function is called to clear the canvas.
