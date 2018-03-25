@@ -7,7 +7,7 @@
 ## Part A. Node Canvas
 
 
-1. Where in this code does the drawing occur?
+**1. Where in this code does the drawing occur?**
 
 ```c++
     ctx.lineCap = 'round';
@@ -21,14 +21,14 @@
     previousPosition=newPosition; // update to the new position.
 ```
 
-2. What are the inputs to the drawing function?
+**2. What are the inputs to the drawing function?**
 
 ```c++
     var transmitData = [data.split(',')[0],data.split(',')[1]];
     io.emit('new-pos', transmitData);
 ```
 
-3. How can the screen be cleared?
+**3. How can the screen be cleared?**
 
 When the server receives reset signal and the following function is called to clear the canvas.
 ```c++
@@ -40,10 +40,14 @@ When the server receives reset signal and the following function is called to cl
 
 ## Part B. Etch a Sketch
 
-1. Describe which sensors you are using as inputs and why.
+**1. Describe which sensors you are using as inputs and why.**
 
-2. In what format does the server expect the X & Y values from the Arduino?
-3. What else does the Arduino need to do? The sensorCode folder has an almost working example.
-4. What range of output X & Y values do you need? Is it better to map the values from the inputs to the outputs in the Arduino code, the Node code or Client code ? Why?
-5. How often do you need to be sending data from the Arduino?
-6. Include a copy of the Arduino code, and a copy of your Server and client side code.
+We are using accelerometer and a button as inputs because it works pretty much like the Thinkpad trackpoint and make the drawing easier. 
+
+**2. In what format does the server expect the X & Y values from the Arduino?**
+"(string) , (string)"
+
+**3. What else does the Arduino need to do? The sensorCode folder has an almost working example.**
+**4. What range of output X & Y values do you need? Is it better to map the values from the inputs to the outputs in the Arduino code, the Node code or Client code ? Why?**
+**5. How often do you need to be sending data from the Arduino?**
+**6. Include a copy of the Arduino code, and a copy of your Server and client side code.**
