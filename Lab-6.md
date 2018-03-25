@@ -75,4 +75,4 @@ We are integrating the button to control whether the drawing should occur on the
 
 **1. Upload video of your Etch-a-Sketch in action, being used by someone else in the class!**
 
-Video[]!()
+Video
