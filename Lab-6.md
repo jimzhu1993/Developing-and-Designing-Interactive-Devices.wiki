@@ -70,3 +70,9 @@ We are integrating the button to control whether the drawing should occur on the
 ```c++
 //Client Code
 ```
+
+## Part C. Make it yours
+
+**1. Upload video of your Etch-a-Sketch in action, being used by someone else in the class!**
+
+Video[]!()
