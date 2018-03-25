@@ -49,6 +49,24 @@ We are using accelerometer and a button as inputs because it works pretty much l
 "(string) , (string)"
 
 **3. What else does the Arduino need to do? The sensorCode folder has an almost working example.**
+
+Arduino has to send the inputs to raspberry pi through the serial port.
+
 **4. What range of output X & Y values do you need? Is it better to map the values from the inputs to the outputs in the Arduino code, the Node code or Client code ? Why?**
+
+0 to 500. 
+
 **5. How often do you need to be sending data from the Arduino?**
+
+We are integrating the button to control whether the drawing should occur on the canvas or not, and the limit a continues drawing should be above 60 fps when human cannot distinguish the continuity, therefore, the 10ms is a reasonable time interval for sending the data.
+
 **6. Include a copy of the Arduino code, and a copy of your Server and client side code.**
+```c++
+//Arduino Code
+```
+```c++
+//Server Code
+```
+```c++
+//Client Code
+```
