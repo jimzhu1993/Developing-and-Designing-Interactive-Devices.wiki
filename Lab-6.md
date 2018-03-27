@@ -54,7 +54,7 @@ Arduino has to send the inputs to raspberry pi through the serial port.
 
 **4. What range of output X & Y values do you need? Is it better to map the values from the inputs to the outputs in the Arduino code, the Node code or Client code ? Why?**
 
-0 to 500. Map function: x :  500 - (x - 250) * 500 / 150   y: (x - 250) *500 / 250. It's better to do it on the Arduino side, so we won't send unnecessary information over the serial port.
+0 to 500. Map function: x :  1000 - (x - 250) * 100 / 150   y: (x - 250) *1000/ 250. It's better to do it on the client side, so different client can render their drawing differently, because we may have different resolution monitors, so the canvas is in different size.
 
 **5. How often do you need to be sending data from the Arduino?**
 
@@ -197,4 +197,7 @@ var firstMessage=true;    // What the first message, to start on the first value
 
 **1. Upload video of your Etch-a-Sketch in action, being used by someone else in the class!**
 
+Add-on Feature:
+1. After the reset button is pressed, the color changes randomly.
+2. The harder you press the force sensitive resistor, the wider the stroke will be.
 [Video](https://drive.google.com/file/d/1I8U2rCxJvacfygdcBfwQ1BKzdsWPsXZ7/view)
