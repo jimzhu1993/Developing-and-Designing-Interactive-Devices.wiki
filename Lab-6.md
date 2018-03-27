@@ -58,7 +58,7 @@ Arduino has to send the inputs to raspberry pi through the serial port.
 
 **5. How often do you need to be sending data from the Arduino?**
 
-We are integrating the button to control whether the drawing should occur on the canvas or not, and the limit a continues drawing should be above 60 fps when human cannot distinguish the continuity, therefore, the 10ms is a reasonable time interval for sending the data.
+We are integrating the button to control whether the drawing should occur on the canvas or not, and the limit a continues drawing should be above 60 fps when human cannot distinguish the continuity, therefore, the 10ms is a reasonable time interval for sending the data, so we don't feel the stroke is jumpy at all.
 
 **6. Include a copy of the Arduino code, and a copy of your Server and client side code.**
 ```c++
