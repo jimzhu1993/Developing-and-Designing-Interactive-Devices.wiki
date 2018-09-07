@@ -34,9 +34,10 @@ Left: v1, Right: v2 (more compact, shorter key travel)
 We used 2 raspberry pi to power our design. One connects the Arduino (which connects to the physical keyboard) to the speaker, thus producing better sound. Another Pi powers the LED display to create gaming effect, which indicates to users which key to press.
 
 ## Project code
-sensor code<br>
+**sensor code**<br>
 
-`const int doPin = 8;
+```c++
+const int doPin = 8;
 const int rePin = 9;
 const int miPin = 10;
 const int faPin = 4;
@@ -79,4 +80,66 @@ void loop() {
   }
   check_ready();
   delay(30);
-}`
+}
+```
+**python code** <br>
+```python
+import pygame
+import pygame.midi
+import pygame.mixer
+from time import sleep
+import RPi.GPIO as GPIO
+from sys import exit
+import serial
+from playsound import playsound
+
+
+port = serial.Serial("/dev/ttyUSB0", baudrate=115200)
+pygame.mixer.init(48000, -16, 1, 1024)
+
+print "Songs Ready."
+
+while True:
+
+   try:
+      rcv = port.readline()[:2]
+      print rcv
+      if (rcv == "DO"):
+         pygame.mixer.music.load("newsounds/Do.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "RE"):
+         pygame.mixer.music.load("newsounds/Re.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "MI"):
+         pygame.mixer.music.load("newsounds/Mi.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "FA"):
+         pygame.mixer.music.load("newsounds/Fa.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "SO"):
+         pygame.mixer.music.load("newsounds/So.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "LA"):
+         pygame.mixer.music.load("newsounds/La.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "TI"):
+         pygame.mixer.music.load("newsounds/Ti.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "B1"):
+         pygame.mixer.music.load("newsounds/B1.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "B2"):
+         pygame.mixer.music.load("newsounds/B2.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "B3"):
+         pygame.mixer.music.load("newsounds/B3.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "B4"):
+         pygame.mixer.music.load("newsounds/B4.mp3")
+         pygame.mixer.music.play()
+      if (rcv == "B5"):
+         pygame.mixer.music.load("newsounds/B5.mp3")
+         pygame.mixer.music.play()
+   except KeyboardInterrupt:
+      exit()
+```
